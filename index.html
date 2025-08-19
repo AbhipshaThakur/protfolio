@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abhipsha Thakur's Portfolio</title>
+    <!-- Use a modern font from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Load Tailwind CSS from CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-image: linear-gradient(to right, #d6e6ff, #d7f9f8, #ffffea, #fff0d4, #fbe0e0, #e5d4ef);
+            color: #1a1e28; /* Deep dark blue for text */
+        }
+        .text-gradient {
+            background-image: linear-gradient(to right, #1a1e28, #1a1e28); /* Dark text on light background */
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+
+    <!-- Header & Navigation -->
+    <header class="py-6 px-4 md:px-8 lg:px-12 flex justify-between items-center sticky top-0 bg-white bg-opacity-80 backdrop-filter backdrop-blur-sm z-50 shadow-lg">
+        <a href="#hero" class="text-2xl font-bold text-[#1a1e28]">
+            Abhipsha Thakur
+        </a>
+        <nav class="hidden md:flex space-x-6 text-[#1a1e28]">
+            <a href="#about" class="hover:text-blue-600 transition duration-300">About</a>
+            <a href="#skills" class="hover:text-blue-600 transition duration-300">Skills</a>
+            <a href="#projects" class="hover:text-blue-600 transition duration-300">Projects</a>
+            <a href="#contact" class="hover:text-blue-600 transition duration-300">Contact</a>
+        </nav>
+        <button id="mobile-menu-button" class="md:hidden text-[#1a1e28] focus:outline-none">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+            </svg>
+        </button>
+    </header>
+
+    <!-- Mobile Menu (Hidden by default) -->
+    <div id="mobile-menu" class="hidden md:hidden fixed inset-0 bg-white z-40 transition-transform transform translate-x-full ease-in-out duration-300">
+        <div class="flex justify-end p-4">
+            <button id="close-mobile-menu" class="text-[#1a1e28]">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                </svg>
+            </button>
+        </div>
+        <nav class="flex flex-col items-center space-y-8 text-xl font-medium pt-12">
+            <a href="#about" class="text-[#1a1e28] hover:text-blue-600 transition duration-300">About</a>
+            <a href="#skills" class="text-[#1a1e28] hover:text-blue-600 transition duration-300">Skills</a>
+            <a href="#projects" class="text-[#1a1e28] hover:text-blue-600 transition duration-300">Projects</a>
+            <a href="#contact" class="text-[#1a1e28] hover:text-blue-600 transition duration-300">Contact</a>
+        </nav>
+    </div>
+
+    <main class="container mx-auto p-4 md:p-8 lg:p-12">
+        <!-- Hero Section -->
+        <section id="hero" class="min-h-[calc(100vh-80px)] flex flex-col items-center justify-center text-center">
+            <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4 text-[#1a1e28]">
+                Hello, I'm <br class="md:hidden"><span class="text-gradient">a Web and Mobile App Developer</span>.
+            </h1>
+            <p class="text-lg md:text-xl text-gray-700 max-w-2xl mb-8">
+                I'm a highly motivated MCA student with a strong foundation in Python, SQL, and Flutter.
+            </p>
+            <a href="#contact" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-full transition duration-300 shadow-lg">
+                Get In Touch
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-10 text-[#1a1e28]">About Me</h2>
+            <div class="bg-white p-8 rounded-xl shadow-2xl max-w-3xl mx-auto">
+                <p class="text-gray-700 text-lg leading-relaxed">
+                    I am an enthusiastic and highly motivated MCA student with a strong foundation in Python, SQL, and Flutter. I have demonstrated experience in web and mobile app development, data management, and team collaboration. With a proven ability to quickly learn new technologies and deliver results under tight deadlines, I possess excellent problem-solving skills and quantitative reasoning abilities. I have hands-on experience in developing applications that streamline business processes.
+                </p>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-10 text-[#1a1e28]">My Skills</h2>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 max-w-5xl mx-auto">
+                <!-- Skill Card - Python -->
+                <div class="bg-white p-6 rounded-xl shadow-lg text-center transform transition duration-300 card-hover">
+                    <h3 class="text-xl font-semibold text-[#1a1e28]">Python</h3>
+                </div>
+                <!-- Skill Card - MySQL -->
+                <div class="bg-white p-6 rounded-xl shadow-lg text-center transform transition duration-300 card-hover">
+                    <h3 class="text-xl font-semibold text-[#1a1e28]">MySQL</h3>
+                </div>
+                <!-- Skill Card - HTML -->
+                <div class="bg-white p-6 rounded-xl shadow-lg text-center transform transition duration-300 card-hover">
+                    <h3 class="text-xl font-semibold text-[#1a1e28]">HTML</h3>
+                </div>
+                <!-- Skill Card - CSS -->
+                <div class="bg-white p-6 rounded-xl shadow-lg text-center transform transition duration-300 card-hover">
+                    <h3 class="text-xl font-semibold text-[#1a1e28]">CSS</h3>
+                </div>
+                <!-- Skill Card - Flutter -->
+                <div class="bg-white p-6 rounded-xl shadow-lg text-center transform transition duration-300 card-hover">
+                    <h3 class="text-xl font-semibold text-[#1a1e28]">Flutter</h3>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-10 text-[#1a1e28]">My Projects</h2>
+            <div class="grid md:grid-cols-1 gap-8 max-w-2xl mx-auto">
+                <!-- Project Card 1: Desktop Assistant -->
+                <div class="bg-white p-6 rounded-xl shadow-2xl transform transition duration-300 card-hover">
+                    <img src="https://placehold.co/600x400/ffffff/1a1e28?text=Desktop+Assistant" alt="Desktop Assistant" class="w-full h-48 object-cover rounded-md mb-4">
+                    <h3 class="text-2xl font-semibold text-[#1a1e28] mb-2">Desktop Assistant</h3>
+                    <p class="text-gray-700 mb-4">A multi-module Python voice assistant featuring natural language processing for voice commands. It includes web automation for searches and media playback, system controls for launching applications, and real-time data retrieval using various APIs. This demonstrates strong skills in Python scripting, modular project design, and API integration.</p>
+                    <div class="flex space-x-4">
+                        <a href="https://github.com/AbhipshaThakur" target="_blank" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-full transition duration-300">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-10 text-[#1a1e28]">Get In Touch</h2>
+            <div class="bg-white p-8 rounded-xl shadow-2xl max-w-2xl mx-auto text-center">
+                <p class="text-gray-700 text-lg mb-6">
+                    I'm always open to new opportunities and collaborations. Feel free to reach out!
+                </p>
+                <div class="flex flex-col md:flex-row justify-center space-x-0 md:space-x-8 mb-6">
+                    <a href="mailto:isha.abhipsha@gmail.com" class="hover:text-blue-600 transition duration-300 flex items-center mb-4 md:mb-0">
+                        <svg class="w-6 h-6 mr-2" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" fill="currentColor"/></svg>
+                        Email
+                    </a>
+                    <a href="https://www.linkedin.com/in/abhipsha-thakur-15397a363" target="_blank" class="hover:text-blue-600 transition duration-300 flex items-center mb-4 md:mb-0">
+                        <svg class="w-6 h-6 mr-2" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 3h-14c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM8 17H5v-6h3v6zM6.5 9.5C5.67 9.5 5 8.83 5 8s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM19 17h-3v-3.5c0-2.49-3-2.2-3 0V17h-3v-6h3v1.5c.95-1.17 2.22-2 3-2.5V11c2.75 0 5 2.25 5 5v1z" fill="currentColor"/></svg>
+                        LinkedIn
+                    </a>
+                    <a href="https://github.com/AbhipshaThakur" target="_blank" class="hover:text-blue-600 transition duration-300 flex items-center">
+                        <svg class="w-6 h-6 mr-2" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.6.111.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.545-1.384-1.332-1.752-1.332-1.752-1.09-.745.083-.73.083-.73 1.205.084 1.839 1.237 1.839 1.237 1.07 1.835 2.809 1.305 3.492.998.108-.776.418-1.305.762-1.604-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.124-.3-0.535-1.52-.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.004-.404 1.021.005 2.047.138 3.006.404 2.292-1.552 3.297-1.23 3.297-1.23.418 1.656.007 2.876-.124 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.802 5.625-5.476 5.92-.42.365-.812 1.15-.812 2.31 0 1.678.015 3.024.015 3.454 0 .322.218.691.826.577 4.766-1.587 8.202-6.085 8.202-11.385C24 5.373 18.627 0 12 0z" fill="currentColor"/></svg>
+                        GitHub
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-6 text-center text-gray-700 text-sm border-t border-gray-300">
+        &copy; 2024 Abhipsha Thakur. All Rights Reserved.
+    </footer>
+
+    <!-- JavaScript for Mobile Menu -->
+    <script>
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const closeMobileMenu = document.getElementById('close-mobile-menu');
+        
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.remove('translate-x-full');
+            mobileMenu.classList.remove('hidden');
+        });
+
+        closeMobileMenu.addEventListener('click', () => {
+            mobileMenu.classList.add('translate-x-full');
+            setTimeout(() => {
+                mobileMenu.classList.add('hidden');
+            }, 300);
+        });
+
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('translate-x-full');
+                setTimeout(() => {
+                    mobileMenu.classList.add('hidden');
+                }, 300);
+            });
+        });
+    </script>
+</body>
+</html>
